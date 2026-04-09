@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作品详情 · 李诺雯</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="works.css">
+</head>
+<body class="works-page">
+
+<!-- 顶部导航 -->
+<nav class="nav scrolled" id="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">← LNW</a>
+    <ul class="nav-links" id="workTabs">
+      <li><a href="?id=0" class="tab-link" data-id="0">单人地宫</a></li>
+      <li><a href="?id=1" class="tab-link" data-id="1">作品二</a></li>
+      <li><a href="?id=2" class="tab-link" data-id="2">作品三</a></li>
+      <li><a href="?id=3" class="tab-link" data-id="3">作品四</a></li>
+    </ul>
+    <div class="nav-menu" id="menuBtn">☰</div>
+  </div>
+</nav>
+
+<!-- 内容区 -->
+<main class="works-main">
+
+  <!-- ========== 作品 0：梦幻西游单人地宫 ========== -->
+  <div class="work-panel" data-panel="0">
+    <div class="work-hero" style="background: linear-gradient(135deg, #0d0520 0%, #2a1060 50%, #5a2090 100%)">
+      <div class="work-hero-inner">
+        <div class="work-hero-label">梦幻西游端游 · 5级常驻系统需求</div>
+        <h1 class="work-hero-title">梦幻西游单人地宫</h1>
+        <p class="work-hero-sub">系统交互优化设计</p>
+        <div class="work-hero-tags">
+          <span>UXD</span><span>常驻系统</span><span>操作优化</span><span>信息架构</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-content">
+      <div class="work-container">
+
+        <!-- 设计问题分析 -->
+        <section class="work-section">
+          <div class="ws-label">PROBLEM ANALYSIS</div>
+          <h2 class="ws-title">设计问题分析</h2>
+          <div class="ws-desc">单人地宫拥有全7种技能·打符·特技·调属性大规模战斗系统，原始界面存在以下核心痛点：</div>
+          <div class="problem-grid">
+            <div class="problem-card">
+              <div class="pc-num">01</div>
+              <h4>操作负荷过重</h4>
+              <p>单人需同时控制多达5个角色 + 5个召唤兽，每组有10个指令，操作复杂度极高</p>
+            </div>
+            <div class="problem-card">
+              <div class="pc-num">02</div>
+              <h4>信息密度过大</h4>
+              <p>旧版将关联技能的视觉锚点放大至右上、右下、左下，分散注意力，决策压力大</p>
+            </div>
+            <div class="problem-card">
+              <div class="pc-num">03</div>
+              <h4>系统一致性缺失</h4>
+              <p>界面布局与显示多张界面时，不同界面呈现完全不同的UI规范，认知成本高</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 优化思路 -->
+        <section class="work-section">
+          <div class="ws-label">STRATEGY</div>
+          <h2 class="ws-title">优化思路</h2>
+          <div class="strategy-grid">
+            <div class="strategy-card">
+              <div class="sc-icon">⚡</div>
+              <h4>操作一体化</h4>
+              <p>角色作战功能一键开启自动，减少重复操作</p>
+            </div>
+            <div class="strategy-card">
+              <div class="sc-icon">📊</div>
+              <h4>信息精简化</h4>
+              <p>隐藏低频信息，降低视觉压力，聚焦核心决策</p>
+            </div>
+            <div class="strategy-card">
+              <div class="sc-icon">🔄</div>
+              <h4>系统一致性</h4>
+              <p>养成组件一致，与常规组件输出保持一致</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 操作一体化 -->
+        <section class="work-section">
+          <div class="ws-label">SOLUTION 01</div>
+          <h2 class="ws-title">操作一体化</h2>
+          <div class="solution-block">
+            <div class="sb-content">
+              <h4>问题：10单位操作真实减负</h4>
+              <p>旧版需手动管理每一个角色和召唤兽的每轮操作，共计10个单位 × N轮决策，极度消耗玩家注意力。</p>
+            </div>
+            <div class="sb-before-after">
+              <div class="ba-item">
+                <div class="ba-label ba-before">优化前</div>
+                <div class="ba-box">手动操作 · 10单位独立控制<br>每轮需10次点击决策</div>
+              </div>
+              <div class="ba-arrow">→</div>
+              <div class="ba-item">
+                <div class="ba-label ba-after">优化后</div>
+                <div class="ba-box">一键开启自动 · 全角色托管<br>专注于关键战术决策</div>
+              </div>
+            </div>
+          </div>
+          <div class="solution-block" style="margin-top:24px">
+            <div class="sb-content">
+              <h4>5角色×3操作 + 跟随移动</h4>
+              <p>移动操作整合为跟随逻辑，Tab切换角色并在组内直接操作，避免频繁切换视角。</p>
+            </div>
+            <div class="sb-before-after">
+              <div class="ba-item">
+                <div class="ba-label ba-before">优化前</div>
+                <div class="ba-box">高频操作 · 角色移动分散<br>操作疲劳感强</div>
+              </div>
+              <div class="ba-arrow">→</div>
+              <div class="ba-item">
+                <div class="ba-label ba-after">优化后</div>
+                <div class="ba-box">Tab切换 · 跟随组内操作<br>减少操作路径</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 信息精简化 -->
+        <section class="work-section">
+          <div class="ws-label">SOLUTION 02</div>
+          <h2 class="ws-title">信息精简化</h2>
+          <div class="solution-block">
+            <div class="sb-content">
+              <h4>旧版信息架构问题</h4>
+              <p>旧版将关联技能的视觉锚点分别放在右上、右下、左下三个角落，导致视线反复跳跃，叠加PP值位置信息，决策压力极大。</p>
+            </div>
+            <div class="info-compare">
+              <div class="ic-item">
+                <div class="ic-label">旧版 ❌</div>
+                <div class="ic-box ic-bad">
+                  <div class="ic-zone" style="top:5%;right:5%">技能区</div>
+                  <div class="ic-zone" style="bottom:5%;right:5%">状态区</div>
+                  <div class="ic-zone" style="bottom:5%;left:5%">PP值</div>
+                  <div class="ic-zone ic-center">战斗画面</div>
+                </div>
+              </div>
+              <div class="ic-arrow">→</div>
+              <div class="ic-item">
+                <div class="ic-label">优化后 ✅</div>
+                <div class="ic-box ic-good">
+                  <div class="ic-zone ic-bottom">信息集成展示区（底部统一）</div>
+                  <div class="ic-zone ic-center">战斗画面（更大视野）</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 系统一致性 -->
+        <section class="work-section">
+          <div class="ws-label">SOLUTION 03</div>
+          <h2 class="ws-title">系统一致性</h2>
+          <div class="consistency-grid">
+            <div class="cg-card">
+              <div class="cg-icon">🎨</div>
+              <h4>界面结构一致</h4>
+              <p>与现有梦幻界面组件规范对齐，养成模块使用统一框架，降低视觉切换成本</p>
+            </div>
+            <div class="cg-card">
+              <div class="cg-icon">📐</div>
+              <h4>显示多张界面</h4>
+              <p>多张界面同屏时，显示规则统一，避免同功能区在不同界面中出现不一致位置</p>
+            </div>
+            <div class="cg-card">
+              <div class="cg-icon">🔧</div>
+              <h4>核心组件外置</h4>
+              <p>核心信息组件统一外置，使地城界面与其他系统界面保持相同的交互预期</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 成果汇总 -->
+        <section class="work-section">
+          <div class="ws-label">OUTCOME</div>
+          <h2 class="ws-title">需求成果汇总</h2>
+          <div class="outcome-grid">
+            <div class="outcome-highlight">
+              <div class="oh-num">6</div>
+              <div class="oh-text">个优秀设计</div>
+            </div>
+            <div class="outcome-list">
+              <div class="ol-item"><span class="ol-dot"></span>拥有外系系统设计</div>
+              <div class="ol-item"><span class="ol-dot"></span>跨内容协调代理</div>
+              <div class="ol-item"><span class="ol-dot"></span>角色内循环单体优化</div>
+              <div class="ol-item"><span class="ol-dot"></span>UI战斗体验结构升级</div>
+              <div class="ol-item"><span class="ol-dot"></span>深度战斗心流优化</div>
+              <div class="ol-item"><span class="ol-dot"></span>温度感升级 · PVP沉浸优化</div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== 作品 1：占位 ========== -->
+  <div class="work-panel" data-panel="1">
+    <div class="work-hero" style="background: linear-gradient(135deg, #051020 0%, #0a2a5a 50%, #1a4fa0 100%)">
+      <div class="work-hero-inner">
+        <div class="work-hero-label">梦幻西游端游 · 商业化系统</div>
+        <h1 class="work-hero-title">作品二</h1>
+        <p class="work-hero-sub">内容补充中，敬请期待…</p>
+      </div>
+    </div>
+    <div class="work-content">
+      <div class="work-container">
+        <div class="placeholder-section">
+          <div class="ph-icon">🚧</div>
+          <h3>内容建设中</h3>
+          <p>此作品详情正在整理中，请稍后查看。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== 作品 2：占位 ========== -->
+  <div class="work-panel" data-panel="2">
+    <div class="work-hero" style="background: linear-gradient(135deg, #051505 0%, #0a3a1a 50%, #1a6a3a 100%)">
+      <div class="work-hero-inner">
+        <div class="work-hero-label">妖怪屋 · 功能系统</div>
+        <h1 class="work-hero-title">作品三</h1>
+        <p class="work-hero-sub">内容补充中，敬请期待…</p>
+      </div>
+    </div>
+    <div class="work-content">
+      <div class="work-container">
+        <div class="placeholder-section">
+          <div class="ph-icon">🚧</div>
+          <h3>内容建设中</h3>
+          <p>此作品详情正在整理中，请稍后查看。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== 作品 3：占位 ========== -->
+  <div class="work-panel" data-panel="3">
+    <div class="work-hero" style="background: linear-gradient(135deg, #201005 0%, #5a2a0a 50%, #a05020 100%)">
+      <div class="work-hero-inner">
+        <div class="work-hero-label">梦幻西游手游 · 战斗系统</div>
+        <h1 class="work-hero-title">作品四</h1>
+        <p class="work-hero-sub">内容补充中，敬请期待…</p>
+      </div>
+    </div>
+    <div class="work-content">
+      <div class="work-container">
+        <div class="placeholder-section">
+          <div class="ph-icon">🚧</div>
+          <h3>内容建设中</h3>
+          <p>此作品详情正在整理中，请稍后查看。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>© 2024 李诺雯 · 游戏UI/UX设计师 · <a href="index.html" style="color:var(--purple-light)">返回首页</a></p>
+</footer>
+
+<script src="works.js"></script>
+</body>
+</html>
